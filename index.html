@@ -431,7 +431,7 @@ textarea.m-field__input { min-height: 96px; resize: vertical; }
 </style>
 <style data-8b-part="section:harbour">
 @layer sections {
-#harbour { --harbour-cols: 2; max-width: 880px; margin-inline: auto; padding: var(--space-2) var(--space-1); overflow-x: clip; background: var(--color-1); }
+#harbour { --harbour-cols: 5; padding: var(--space-2) var(--space-1); overflow-x: clip; background: var(--color-1); }
 #harbour .harbour__title { max-width: 12ch; margin: 0 auto; text-align: center; }
 #harbour .harbour__lede { max-width: 44ch; margin: clamp(24px, 4vh, 40px) auto 0; text-align: center; }
 #harbour .harbour__field { position: relative; margin-top: clamp(56px, 10vh, 110px); }
@@ -442,7 +442,7 @@ textarea.m-field__input { min-height: 96px; resize: vertical; }
 #harbour .harbour__ph img { width: 100%; height: 100%; object-fit: cover; }
 #harbour .harbour__tile figcaption { color: var(--color-4); }
 @media (max-width: 760px) {
-  #harbour { --harbour-cols: 2; }
+  #harbour { --harbour-cols: 3; }
   #harbour .harbour__grid { gap: 40px 16px; }
   #harbour .harbour__tile figcaption { font-size: 10.5px; letter-spacing: .06em; }
 }
@@ -910,17 +910,28 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
     </article>
   </div>
 </section>
-<!-- harbour: a grid of four small photos of the town around a held button; the tiles part to leave a clearing as each row passes the middle (animation: scene:harbour) -->
+<!-- harbour: a grid of fifteen small photos of the town around a held button; the tiles part to leave a clearing as each row passes the middle (animation: scene:harbour) -->
 <section id="harbour" class="harbour" data-8b-section="harbour">
   <h2 class="m-text-2 harbour__title" data-8b-motion="tide" data-8b-split="lines">Galeria de fotos</h2>
   <p class="m-text harbour__lede">As fotos oficiais do complexo entram na entrega do site.</p>
   <div class="harbour__field">
     <div class="harbour__label"><a class="m-btn" href="#contact"><span class="m-btn__label">Consultar datas</span></a></div>
     <ul class="harbour__grid" data-8b-items>
-      <li class="harbour__tile"><figure><div class="harbour__ph"><img src="img/foto-em-breve.svg" alt="Hotel, foto oficial em breve" width="400" height="260" loading="lazy"></div><figcaption class="m-text-4">Hotel</figcaption></figure></li>
-      <li class="harbour__tile"><figure><div class="harbour__ph"><img src="img/foto-em-breve.svg" alt="Posto, foto oficial em breve" width="400" height="420" loading="lazy"></div><figcaption class="m-text-4">Posto</figcaption></figure></li>
-      <li class="harbour__tile"><figure><div class="harbour__ph"><img src="img/foto-em-breve.svg" alt="Restaurante, foto oficial em breve" width="120" height="100" loading="lazy"></div><figcaption class="m-text-4">Restaurante</figcaption></figure></li>
-      <li class="harbour__tile"><figure><div class="harbour__ph"><img src="img/foto-em-breve.svg" alt="Quartos, foto oficial em breve" width="300" height="150" loading="lazy"></div><figcaption class="m-text-4">Quartos</figcaption></figure></li>
+      <li class="harbour__tile"><figure><div class="harbour__ph"><img src="img/foto-em-breve.svg" alt="Foto 01, oficial em breve" width="400" height="260" loading="lazy"></div><figcaption class="m-text-4">Foto 01</figcaption></figure></li>
+      <li class="harbour__tile"><figure><div class="harbour__ph"><img src="img/foto-em-breve.svg" alt="Foto 02, oficial em breve" width="400" height="420" loading="lazy"></div><figcaption class="m-text-4">Foto 02</figcaption></figure></li>
+      <li class="harbour__tile"><figure><div class="harbour__ph"><img src="img/foto-em-breve.svg" alt="Foto 03, oficial em breve" width="120" height="100" loading="lazy"></div><figcaption class="m-text-4">Foto 03</figcaption></figure></li>
+      <li class="harbour__tile"><figure><div class="harbour__ph"><img src="img/foto-em-breve.svg" alt="Foto 04, oficial em breve" width="300" height="150" loading="lazy"></div><figcaption class="m-text-4">Foto 04</figcaption></figure></li>
+      <li class="harbour__tile"><figure><div class="harbour__ph"><img src="img/foto-em-breve.svg" alt="Foto 05, oficial em breve" width="170" height="100" loading="lazy"></div><figcaption class="m-text-4">Foto 05</figcaption></figure></li>
+      <li class="harbour__tile"><figure><div class="harbour__ph"><img src="img/foto-em-breve.svg" alt="Foto 06, oficial em breve" width="115" height="60" loading="lazy"></div><figcaption class="m-text-4">Foto 06</figcaption></figure></li>
+      <li class="harbour__tile"><figure><div class="harbour__ph"><img src="img/foto-em-breve.svg" alt="Foto 07, oficial em breve" width="100" height="145" loading="lazy"></div><figcaption class="m-text-4">Foto 07</figcaption></figure></li>
+      <li class="harbour__tile"><figure><div class="harbour__ph"><img src="img/foto-em-breve.svg" alt="Foto 08, oficial em breve" width="510" height="160" loading="lazy"></div><figcaption class="m-text-4">Foto 08</figcaption></figure></li>
+      <li class="harbour__tile"><figure><div class="harbour__ph"><img src="img/foto-em-breve.svg" alt="Foto 09, oficial em breve" width="385" height="205" loading="lazy"></div><figcaption class="m-text-4">Foto 09</figcaption></figure></li>
+      <li class="harbour__tile"><figure><div class="harbour__ph"><img src="img/foto-em-breve.svg" alt="Foto 10, oficial em breve" width="810" height="55" loading="lazy"></div><figcaption class="m-text-4">Foto 10</figcaption></figure></li>
+      <li class="harbour__tile"><figure><div class="harbour__ph"><img src="img/foto-em-breve.svg" alt="Foto 11, oficial em breve" width="255" height="110" loading="lazy"></div><figcaption class="m-text-4">Foto 11</figcaption></figure></li>
+      <li class="harbour__tile"><figure><div class="harbour__ph"><img src="img/foto-em-breve.svg" alt="Foto 12, oficial em breve" width="250" height="105" loading="lazy"></div><figcaption class="m-text-4">Foto 12</figcaption></figure></li>
+      <li class="harbour__tile"><figure><div class="harbour__ph"><img src="img/foto-em-breve.svg" alt="Foto 13, oficial em breve" width="175" height="80" loading="lazy"></div><figcaption class="m-text-4">Foto 13</figcaption></figure></li>
+      <li class="harbour__tile"><figure><div class="harbour__ph"><img src="img/foto-em-breve.svg" alt="Foto 14, oficial em breve" width="155" height="165" loading="lazy"></div><figcaption class="m-text-4">Foto 14</figcaption></figure></li>
+      <li class="harbour__tile"><figure><div class="harbour__ph"><img src="img/foto-em-breve.svg" alt="Foto 15, oficial em breve" width="745" height="880" loading="lazy"></div><figcaption class="m-text-4">Foto 15</figcaption></figure></li>
     </ul>
   </div>
 </section>

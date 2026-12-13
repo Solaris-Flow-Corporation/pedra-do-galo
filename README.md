@@ -6,7 +6,7 @@ Site em um único arquivo (`index.html`), sem build, para o Hotel Pedra do Galo 
 
 ## Pendências (confirmar com o hotel)
 - Complexo (posto, restaurante): confirmar endereço do posto/restaurante, horários e serviços; o site só afirma que os três ficam no mesmo complexo na BR-110.
-- Fotos: a galeria tem 4 espaços; as imagens usam `img/foto-em-breve.svg`. Troque pelas fotos reais do hotel.
+- Fotos: a galeria tem 15 espaços; as imagens usam `img/foto-em-breve.svg`. Troque pelas fotos reais do hotel.
 - WhatsApp (83) 99815-4807 e telefone (83) 3472-2389 vieram de diretórios online; confirmar.
 - Nota 4,4 no Google Maps (209 avaliações): atualizar quando mudar.
 - Tipos de quarto, valores, café da manhã, estacionamento, Wi-Fi e demais comodidades.
